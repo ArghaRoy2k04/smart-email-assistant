@@ -1,0 +1,43 @@
+.ai-tools-wrapper {
+  display: inline-flex !important;
+  align-items: center !important;
+  margin-right: 8px !important;
+}
+
+.ai-tone-select {
+  height: 36px !important;
+  border-radius: 18px !important;
+  padding: 0 12px !important;
+  border: 1px solid #dadce0 !important;
+  background-color: #ffffff !important;
+  color: #3c4043 !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  outline: none !important;
+  cursor: pointer !important;
+  margin-right: 6px !important;
+}
+
+.ai-tone-select:hover {
+  border-color: #0b57d0 !important;
+  background-color: #f8f9fa !important;
+}
+
+.ai-reply-button {
+  background-color: #0b57d0 !important;
+  color: white !important;
+  border-radius: 18px !important;
+  padding: 0 16px !important;
+  height: 36px !important;
+  font-weight: 500 !important;
+  font-size: 14px !important;
+  cursor: pointer !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.ai-reply-button:hover {
+  background-color: #0842a0 !important;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.2) !important;
+}
